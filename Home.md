@@ -16,7 +16,7 @@
 - [x] 公告弹窗提示 - 在比赛过程中，发布公告时可以给所有在线用户发布弹窗提示有新公告
 - [x] 记录出错数据 - 可以查看提交方案的出错数据
 - [x] 新闻门户首页 - 首页显示新闻，各种公告等
-- [x] 支持多语言 - 现支持 C、C++、Java、Python3
+- [x] 支持多语言 - 现支持 C、C++、Java、Python 3
 - [x] 支持 Katex 数学公式
 - [x] 题目描述多组样例 - 在一道题目的样例描述中，可以提供多组样例
 - [x] 对比赛发布题解
@@ -28,8 +28,6 @@
 - [x] 积分榜 - 对参加比赛的用户进行积分结算，并进行排名
 
 ## 版本信息
-
-SCNUOJ 派生自 JNOJ [`67a9d41`](https://github.com/shi-yang/jnoj/tree/67a9d4106dee62727e840ee9318f6ddd45daab84) 这一提交，原则上此提交之前 JNOJ 所有实现的功能 SCNUOJ 均提供支持，请查阅 [JNOJ 自述文件](https://github.com/shi-yang/jnoj/blob/67a9d4106dee62727e840ee9318f6ddd45daab84/README.md) 和 [JNOJ 网站](https://www.jnoj.org/) 了解该项目。此后 SCNUOJ 所做的所有变动（无论是功能的新增还是删除）均反映在了我们的 [版本发行日志](https://github.com/SCNU-SoCoding/scnuoj/releases) 上。
 
 在生成当前稳定版本和开发版本信息如下：
 
