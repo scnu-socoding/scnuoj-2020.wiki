@@ -1,18 +1,6 @@
-# SCNUOJ Wiki
+欢迎来到 SCNUOJ 开发者维基！
 
-欢迎来到 SCNUOJ 项目维基！
-
-## 用户指南
-
-如果你是 SCNUOJ 普通用户或出题人，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑，请先阅读那里的信息。
-
-## 部署指南
-
-[这篇文章](#) 将指引你在服务器配置 LNMP 环境并部署 SCNUOJ。
-
-## 开发指南
-
-如果你希望参与 SCNUOJ 的维护和开发，无论是否是华南师大软协成员，我们都非常欢迎你加入，[开发指南](#) 提供了不少具体的指引。
+> 如果你是 SCNUOJ 普通用户或出题人，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑，请先阅读那里的信息。
 
 ## 版本信息
 
