@@ -4,7 +4,7 @@
 
 ## 如果你是 SCNUSEer...
 
-**如果你是 SCNUOJ 普通用户**，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑。
+**如果你是 SCNUOJ 普通用户或出题人**，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑。
 
 ## 部署指南
 
