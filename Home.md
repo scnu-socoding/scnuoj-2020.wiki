@@ -1,3 +1,5 @@
+> 维基建设中
+
 欢迎来到 SCNUOJ 开发者维基！我们希望这个维基可以帮助你参与到 SCNUOJ 这个项目中来。
 
 如果你是 SCNUOJ 使用者，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑，请先阅读那里的信息。
