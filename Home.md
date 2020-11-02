@@ -17,11 +17,17 @@ JNOJ 的 [自述文件](https://github.com/shi-yang/jnoj/blob/master/README.md) 
 
 SCNUOJ 在 JNOJ 的基础上做了大量修改。[发行注记](https://github.com/SCNU-SoCoding/scnuoj/releases/) 记录了已经发布的变化。
 
-## 框架
+## SCNUOJ 用了哪个框架？
 
 站点采用了 Yii 2 框架，Yii 2 使用了 Web 开发中广泛采用的模型-视图-控制器设计模式，即 MVC。如果你接触过任意的 MVC 框架，应该可以很快上手。
 
 判题机部分逻辑取自 HUSTOJ，安全性主要通过限制系统调用保障。
+
+## 如何部署 SCNUOJ？
+
+## 如何深入了解这个项目？
+
+TODO
 
 ## 版本信息
 
