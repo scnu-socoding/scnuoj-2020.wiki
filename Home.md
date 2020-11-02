@@ -2,7 +2,7 @@
 
 如果你是 SCNUOJ 使用者，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑，请先阅读那里的信息。
 
-## 为什么基于 JNOJ？
+## SCNUOJ 有何特色？为什么基于 JNOJ 开发？
 
 当前我们有着这么一些需求：
 
@@ -11,7 +11,17 @@
 - 希望引入助教角色，即题目管理员以协助我们上传题目。
 - 希望有一个强大的造题系统，希望有 Testlib 支持。
 
-JNOJ 是最接近我们需求的在线判题系统，所以 SCNUOJ 也基于 JNOJ 开发。
+由于时间短任务重，而 JNOJ 是最接近我们需求的在线判题系统，所以 SCNUOJ 基于 JNOJ 开发。
+
+JNOJ 的 [自述文件](https://github.com/shi-yang/jnoj/blob/master/README.md) 提供了一些功能特性信息，可供参考。
+
+SCNUOJ 在 JNOJ 的基础上做了大量修改。[发行注记](https://github.com/SCNU-SoCoding/scnuoj/releases/) 记录了已经发布的变化。
+
+## 框架
+
+站点采用了 Yii 2 框架，Yii 2 使用了 Web 开发中广泛采用的模型-视图-控制器设计模式，即 MVC。如果你接触过任意的 MVC 框架，应该可以很快上手。
+
+判题机部分逻辑取自 HUSTOJ，安全性主要通过限制系统调用保障。
 
 ## 版本信息
 
