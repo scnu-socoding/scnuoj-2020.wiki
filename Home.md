@@ -35,5 +35,5 @@
 
 | 分支 | 版本 | 描述 | 部署状态 | 发行说明 | 
 |:---:|:---:|:---:|:---:|:---:|
-| `master` | 2020-current | 当前稳定版本 | [外网](https://oj.socoding.cn/) / [校园网](http://10.191.65.243:5000/) | [发行说明](https://github.com/SCNU-SoCoding/scnuoj/releases/tag/2020) |
-| `next` | 2021-current | 当前开发版本 | [校园网](http://10.191.65.243:5050/) | N/A |
+| `master` | 2020.x | 当前稳定版本 | [外网](https://oj.socoding.cn/) / [校园网](http://10.191.65.243:5000/) | [发行说明](https://github.com/SCNU-SoCoding/scnuoj/releases/tag/2020) |
+| `next` | 2021.x | 当前开发版本 | [校园网](http://10.191.65.243:5050/) | N/A |
