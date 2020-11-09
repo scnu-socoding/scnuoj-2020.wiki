@@ -1,3 +1,5 @@
+> 施工中，忙着迭代没时间写文档了呜呜呜。要部署的话就是 JNOJ 那一套把 LNMP 配好就行啦（PHP 最好是 7.2 哦），但是要 `composer install` 一下才行，另外 `scnuoj-patches` 下有一个补丁在 `composer install` 完可以打一个避免敲 LaTex 时下标的下划线被识别为倾斜了～
+
 欢迎来到 SCNUOJ 开发者维基！我们希望这个维基可以帮助你参与到 SCNUOJ 这个项目中来。
 
 如果你是 SCNUOJ 使用者，[SCNUOJ 帮助页面](https://oj.socoding.cn/wiki/index) 可能会更好地解答你的疑惑，请先阅读那里的信息。
